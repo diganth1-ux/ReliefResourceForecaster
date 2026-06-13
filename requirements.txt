@@ -8,3 +8,4 @@ streamlit-folium
 geopandas
 plotly
 joblib
+nbformat
